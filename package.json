@@ -1,0 +1,19 @@
+{
+  "name": "cashtag-tracker",
+  "version": "1.0.0",
+  "description": "Track $TICKER mentions across social platforms",
+  "bin": {
+    "cashtag-tracker": "./bin/cashtag-tracker.js"
+  },
+  "scripts": {
+    "test": "node bin/cashtag-tracker.js --help && echo 'Tests passed'"
+  },
+  "keywords": ["cashtag", "tracker", "trading", "sentiment", "social"],
+  "author": "Maine Klaw",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3",
+    "node-fetch": "^2.7.0"
+  }
+}
